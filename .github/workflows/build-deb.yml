@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       CI: true
 
@@ -48,7 +48,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/theos
-          key: theos-rootless-${{ runner.os }}-v1
+          key: theos-rootless-ubuntu-24.04-v1
 
       - name: Install Theos and iOS SDK
         if: steps.cache-theos.outputs.cache-hit != 'true'
