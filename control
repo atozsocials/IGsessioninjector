@@ -1,0 +1,9 @@
+Package: com.igtokeninjector.tweak
+Name: IGTokenInjector
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Injects a full Instagram session bundle (cookies, Authorization header, Keychain items, and NSUserDefaults) into the active Crane container.
+Maintainer: IGTokenInjector
+Author: IGTokenInjector
+Section: Tweaks
+Depends: mobilesubstrate | ellekit

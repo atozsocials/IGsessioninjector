@@ -1,0 +1,114 @@
+{
+  "clear_existing_cookies": true,
+  "cookies": [
+    {
+      "name": "sessionid",
+      "value": "REPLACE_WITH_SESSIONID",
+      "domain": ".instagram.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": true,
+      "expires": 1893456000
+    },
+    {
+      "name": "ds_user_id",
+      "value": "REPLACE_WITH_DS_USER_ID",
+      "domain": ".instagram.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": false,
+      "expires": 1893456000
+    },
+    {
+      "name": "csrftoken",
+      "value": "REPLACE_WITH_CSRFTOKEN",
+      "domain": ".instagram.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": false,
+      "expires": 1893456000
+    },
+    {
+      "name": "mid",
+      "value": "REPLACE_WITH_MID",
+      "domain": ".instagram.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": false,
+      "expires": 1893456000
+    },
+    {
+      "name": "ig_did",
+      "value": "REPLACE_WITH_IG_DID",
+      "domain": ".instagram.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": true,
+      "expires": 1893456000
+    },
+    {
+      "name": "rur",
+      "value": "REPLACE_WITH_RUR",
+      "domain": ".instagram.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": true,
+      "expires": 1893456000
+    },
+    {
+      "name": "shbid",
+      "value": "REPLACE_WITH_SHBID",
+      "domain": ".instagram.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": true,
+      "expires": 1893456000
+    },
+    {
+      "name": "shbts",
+      "value": "REPLACE_WITH_SHBTS",
+      "domain": ".instagram.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": true,
+      "expires": 1893456000
+    },
+    {
+      "name": "datr",
+      "value": "REPLACE_WITH_DATR",
+      "domain": ".instagram.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": true,
+      "expires": 1893456000
+    },
+    {
+      "name": "sessionid",
+      "value": "REPLACE_WITH_SESSIONID",
+      "domain": "i.instagram.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": true,
+      "expires": 1893456000
+    }
+  ],
+  "authorization": "Bearer IGT:2:REPLACE_WITH_BASE64_IGT_TOKEN",
+  "keychain": [
+    {
+      "service": "com.burbn.instagram.auth",
+      "account": "ig_session_token",
+      "value": "REPLACE_WITH_KEYCHAIN_STRING_VALUE",
+      "accessGroup": "MH92556847.com.burbn.instagram",
+      "accessible": "afterFirstUnlock"
+    },
+    {
+      "service": "com.burbn.instagram.binary",
+      "account": "ig_session_blob",
+      "data": "UkVQTEFDRV9XSVRIX0JBU0U2NF9EQVRB",
+      "accessible": "afterFirstUnlock"
+    }
+  ],
+  "user_defaults": {
+    "ig_injected_profile_note": "example-container-session"
+  }
+}

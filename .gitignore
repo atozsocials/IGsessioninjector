@@ -1,0 +1,6 @@
+.theos/
+packages/
+.DS_Store
+ig_session.json
+ig_session.applied.json
+ig_session.export.json
